@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --icon="C:\\Users\\jaspe\\Envs\\open_orders\\open_orders.ico" open_orders_V7.0.py
